@@ -701,8 +701,8 @@ dependencies = [
 
 [[package]]
 name = "mb3d"
-version = "0.3.20"
-source = "git+https://github.com/thr32423/mb3d-rs?tag=v0.3.20#07ea9f68a8588cbdf23c3c116c1baae41bc250b2"
+version = "0.3.21"
+source = "git+https://github.com/thr32423/mb3d-rs?tag=v0.3.21#3d091b91ce4957286cd6a25d502cf01db7140818"
 dependencies = [
  "cranelift-codegen",
  "cranelift-frontend",
