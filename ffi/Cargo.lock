@@ -612,8 +612,8 @@ dependencies = [
 
 [[package]]
 name = "mb3d"
-version = "0.3.28"
-source = "git+https://github.com/thr32423/mb3d-rs?tag=v0.3.28#45009c9f7145123a5b8517c9cd99d31688243cd6"
+version = "0.3.29"
+source = "git+https://github.com/thr32423/mb3d-rs?tag=v0.3.29#bf74fbe9851d57af596ef9614f0d5b80738e7cbc"
 dependencies = [
  "cranelift-codegen",
  "cranelift-frontend",
@@ -630,7 +630,7 @@ dependencies = [
 [[package]]
 name = "mb3d-capi"
 version = "0.1.0"
-source = "git+https://github.com/thr32423/mb3d-rs?tag=v0.3.28#45009c9f7145123a5b8517c9cd99d31688243cd6"
+source = "git+https://github.com/thr32423/mb3d-rs?tag=v0.3.29#bf74fbe9851d57af596ef9614f0d5b80738e7cbc"
 dependencies = [
  "mb3d",
 ]
